@@ -7,3 +7,6 @@ CONTAINER ID    IMAGE                               COMMAND         CREATED     
 ```
 
 The implementation should use `--format '{{json .}}'`
+
+
+![containers](https://user-images.githubusercontent.com/10364051/171724432-916e6a84-6caf-4680-8840-7e383b563e0a.png)
